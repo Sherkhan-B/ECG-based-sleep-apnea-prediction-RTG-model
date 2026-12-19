@@ -1,0 +1,30 @@
+IRL-reward RTGs rebuilt: scale=943.4 range=[-0.598,0.889]
+Calculating safe trajectory windows (preventing patient crossover)...
+Dataset ready: Built 15202 safe sliding windows.
+[seed 42] frac +1.022: sens=0.4658 spec=0.8227
+[seed 42] frac +0.614: sens=0.5617 spec=0.8405
+[seed 42] frac +0.204: sens=0.7035 spec=0.6568
+[seed 42] frac +0.000: sens=0.8536 spec=0.5685
+[seed 42] frac -0.204: sens=0.9133 spec=0.5111
+[seed 42] frac -0.614: sens=0.9366 spec=0.4523
+[seed 42] IRL-reward controllability AUC=0.7627
+Calculating safe trajectory windows (preventing patient crossover)...
+Dataset ready: Built 15202 safe sliding windows.
+[seed 0] frac +1.022: sens=0.6002 spec=0.7032
+[seed 0] frac +0.614: sens=0.6490 spec=0.8245
+[seed 0] frac +0.204: sens=0.6655 spec=0.6761
+[seed 0] frac +0.000: sens=0.7921 spec=0.6020
+[seed 0] frac -0.204: sens=0.8560 spec=0.5515
+[seed 0] frac -0.614: sens=0.9096 spec=0.5193
+[seed 0] IRL-reward controllability AUC=0.7697
+Calculating safe trajectory windows (preventing patient crossover)...
+Dataset ready: Built 15202 safe sliding windows.
+[seed 1] frac +1.022: sens=0.5898 spec=0.6934
+[seed 1] frac +0.614: sens=0.6325 spec=0.8717
+[seed 1] frac +0.204: sens=0.6377 spec=0.6883
+[seed 1] frac +0.000: sens=0.7592 spec=0.5942
+[seed 1] frac -0.204: sens=0.8736 spec=0.5221
+[seed 1] frac -0.614: sens=0.9195 spec=0.4717
+[seed 1] IRL-reward controllability AUC=0.7752
+
+IRL-reward AUC mean=0.7692 sd=0.0062 (hand-set: 0.7688)

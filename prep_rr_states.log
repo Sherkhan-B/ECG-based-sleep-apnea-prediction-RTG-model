@@ -1,0 +1,7 @@
+encoder: causal 5-min window, 34 epochs
+
+Training baseline classifier for synthetic agent generation...
+  Perfect  agent | mean RTG 1166.9 | sensitivity 1.00
+  Cautious agent | mean RTG 1012.1 | sensitivity 0.96
+  Careless agent | mean RTG 622.5 | sensitivity 0.73
+saved train states (51135, 45), test states (17268, 45) (rtg_scale 5770)

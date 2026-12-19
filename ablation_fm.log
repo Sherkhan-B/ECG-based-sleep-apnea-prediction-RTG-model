@@ -1,0 +1,588 @@
+Resuming: 30 (seed,config) runs already complete; skipping those.
+
+########## SEED 42 ##########
+[seed 42] baseline         SKIP (cached AUC=0.7527)
+Calculating safe trajectory windows (preventing patient crossover)...
+Dataset ready: Built 15202 safe sliding windows.
+
+Running full clinical rollout with Raw Initial Target = 5000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 6104 | TN: 2167 | FP: 8551 | FN: 446
+Sensitivity (Catching Apnea): 93.19%
+Specificity (Avoiding False Alarms): 20.22%
+
+Running full clinical rollout with Raw Initial Target = 3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 5733 | TN: 3986 | FP: 6732 | FN: 817
+Sensitivity (Catching Apnea): 87.53%
+Specificity (Avoiding False Alarms): 37.19%
+
+Running full clinical rollout with Raw Initial Target = 1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 4208 | TN: 7728 | FP: 2990 | FN: 2342
+Sensitivity (Catching Apnea): 64.24%
+Specificity (Avoiding False Alarms): 72.10%
+
+Running full clinical rollout with Raw Initial Target = 0.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 3190 | TN: 9186 | FP: 1532 | FN: 3360
+Sensitivity (Catching Apnea): 48.70%
+Specificity (Avoiding False Alarms): 85.71%
+
+Running full clinical rollout with Raw Initial Target = -1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 2007 | TN: 10350 | FP: 368 | FN: 4543
+Sensitivity (Catching Apnea): 30.64%
+Specificity (Avoiding False Alarms): 96.57%
+
+Running full clinical rollout with Raw Initial Target = -3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 559 | TN: 10685 | FP: 33 | FN: 5991
+Sensitivity (Catching Apnea): 8.53%
+Specificity (Avoiding False Alarms): 99.69%
+[seed 42] fm_tier0         AUC=0.7398
+
+########## SEED 0 ##########
+[seed 0] baseline         SKIP (cached AUC=0.7434)
+Calculating safe trajectory windows (preventing patient crossover)...
+Dataset ready: Built 15202 safe sliding windows.
+
+Running full clinical rollout with Raw Initial Target = 5000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 6141 | TN: 2198 | FP: 8520 | FN: 409
+Sensitivity (Catching Apnea): 93.76%
+Specificity (Avoiding False Alarms): 20.51%
+
+Running full clinical rollout with Raw Initial Target = 3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 5802 | TN: 4135 | FP: 6583 | FN: 748
+Sensitivity (Catching Apnea): 88.58%
+Specificity (Avoiding False Alarms): 38.58%
+
+Running full clinical rollout with Raw Initial Target = 1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 3985 | TN: 8204 | FP: 2514 | FN: 2565
+Sensitivity (Catching Apnea): 60.84%
+Specificity (Avoiding False Alarms): 76.54%
+
+Running full clinical rollout with Raw Initial Target = 0.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 2689 | TN: 9703 | FP: 1015 | FN: 3861
+Sensitivity (Catching Apnea): 41.05%
+Specificity (Avoiding False Alarms): 90.53%
+
+Running full clinical rollout with Raw Initial Target = -1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 1749 | TN: 10337 | FP: 381 | FN: 4801
+Sensitivity (Catching Apnea): 26.70%
+Specificity (Avoiding False Alarms): 96.45%
+
+Running full clinical rollout with Raw Initial Target = -3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 503 | TN: 10659 | FP: 59 | FN: 6047
+Sensitivity (Catching Apnea): 7.68%
+Specificity (Avoiding False Alarms): 99.45%
+[seed 0] fm_tier0         AUC=0.7437
+
+########## SEED 1 ##########
+[seed 1] baseline         SKIP (cached AUC=0.7449)
+Calculating safe trajectory windows (preventing patient crossover)...
+Dataset ready: Built 15202 safe sliding windows.
+
+Running full clinical rollout with Raw Initial Target = 5000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 6119 | TN: 1640 | FP: 9078 | FN: 431
+Sensitivity (Catching Apnea): 93.42%
+Specificity (Avoiding False Alarms): 15.30%
+
+Running full clinical rollout with Raw Initial Target = 3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 5775 | TN: 2858 | FP: 7860 | FN: 775
+Sensitivity (Catching Apnea): 88.17%
+Specificity (Avoiding False Alarms): 26.67%
+
+Running full clinical rollout with Raw Initial Target = 1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 4262 | TN: 7643 | FP: 3075 | FN: 2288
+Sensitivity (Catching Apnea): 65.07%
+Specificity (Avoiding False Alarms): 71.31%
+
+Running full clinical rollout with Raw Initial Target = 0.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 3133 | TN: 9539 | FP: 1179 | FN: 3417
+Sensitivity (Catching Apnea): 47.83%
+Specificity (Avoiding False Alarms): 89.00%
+
+Running full clinical rollout with Raw Initial Target = -1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 1970 | TN: 10280 | FP: 438 | FN: 4580
+Sensitivity (Catching Apnea): 30.08%
+Specificity (Avoiding False Alarms): 95.91%
+
+Running full clinical rollout with Raw Initial Target = -3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 485 | TN: 10660 | FP: 58 | FN: 6065
+Sensitivity (Catching Apnea): 7.40%
+Specificity (Avoiding False Alarms): 99.46%
+[seed 1] fm_tier0         AUC=0.7269
+
+########## SEED 2 ##########
+[seed 2] baseline         SKIP (cached AUC=0.7517)
+Calculating safe trajectory windows (preventing patient crossover)...
+Dataset ready: Built 15202 safe sliding windows.
+
+Running full clinical rollout with Raw Initial Target = 5000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 5922 | TN: 2333 | FP: 8385 | FN: 628
+Sensitivity (Catching Apnea): 90.41%
+Specificity (Avoiding False Alarms): 21.77%
+
+Running full clinical rollout with Raw Initial Target = 3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 5510 | TN: 4398 | FP: 6320 | FN: 1040
+Sensitivity (Catching Apnea): 84.12%
+Specificity (Avoiding False Alarms): 41.03%
+
+Running full clinical rollout with Raw Initial Target = 1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 4150 | TN: 8061 | FP: 2657 | FN: 2400
+Sensitivity (Catching Apnea): 63.36%
+Specificity (Avoiding False Alarms): 75.21%
+
+Running full clinical rollout with Raw Initial Target = 0.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 2835 | TN: 9609 | FP: 1109 | FN: 3715
+Sensitivity (Catching Apnea): 43.28%
+Specificity (Avoiding False Alarms): 89.65%
+
+Running full clinical rollout with Raw Initial Target = -1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 1877 | TN: 10292 | FP: 426 | FN: 4673
+Sensitivity (Catching Apnea): 28.66%
+Specificity (Avoiding False Alarms): 96.03%
+
+Running full clinical rollout with Raw Initial Target = -3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 683 | TN: 10547 | FP: 171 | FN: 5867
+Sensitivity (Catching Apnea): 10.43%
+Specificity (Avoiding False Alarms): 98.40%
+[seed 2] fm_tier0         AUC=0.7328
+
+########## SEED 3 ##########
+[seed 3] baseline         SKIP (cached AUC=0.7599)
+Calculating safe trajectory windows (preventing patient crossover)...
+Dataset ready: Built 15202 safe sliding windows.
+
+Running full clinical rollout with Raw Initial Target = 5000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 5811 | TN: 2829 | FP: 7889 | FN: 739
+Sensitivity (Catching Apnea): 88.72%
+Specificity (Avoiding False Alarms): 26.39%
+
+Running full clinical rollout with Raw Initial Target = 3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 5409 | TN: 4635 | FP: 6083 | FN: 1141
+Sensitivity (Catching Apnea): 82.58%
+Specificity (Avoiding False Alarms): 43.25%
+
+Running full clinical rollout with Raw Initial Target = 1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 3954 | TN: 7860 | FP: 2858 | FN: 2596
+Sensitivity (Catching Apnea): 60.37%
+Specificity (Avoiding False Alarms): 73.33%
+
+Running full clinical rollout with Raw Initial Target = 0.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 2876 | TN: 9179 | FP: 1539 | FN: 3674
+Sensitivity (Catching Apnea): 43.91%
+Specificity (Avoiding False Alarms): 85.64%
+
+Running full clinical rollout with Raw Initial Target = -1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 1921 | TN: 9962 | FP: 756 | FN: 4629
+Sensitivity (Catching Apnea): 29.33%
+Specificity (Avoiding False Alarms): 92.95%
+
+Running full clinical rollout with Raw Initial Target = -3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 766 | TN: 10371 | FP: 347 | FN: 5784
+Sensitivity (Catching Apnea): 11.69%
+Specificity (Avoiding False Alarms): 96.76%
+[seed 3] fm_tier0         AUC=0.7091
+
+===== MULTI-SEED SUMMARY (5 seeds requested) =====
+config              mean    std   paired delta vs baseline (effect of REMOVING it)
+baseline          0.7505 0.0059
+fm_tier0          0.7304 0.0122   -0.0201 +/- 0.0168  (1/5 seeds: removing raised AUC)
+Resuming: 35 (seed,config) runs already complete; skipping those.
+
+########## SEED 42 ##########
+[seed 42] baseline         SKIP (cached AUC=0.7527)
+Calculating safe trajectory windows (preventing patient crossover)...
+Dataset ready: Built 15202 safe sliding windows.
+
+Running full clinical rollout with Raw Initial Target = 5000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 5299 | TN: 5029 | FP: 5689 | FN: 1251
+Sensitivity (Catching Apnea): 80.90%
+Specificity (Avoiding False Alarms): 46.92%
+
+Running full clinical rollout with Raw Initial Target = 3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 5002 | TN: 6081 | FP: 4637 | FN: 1548
+Sensitivity (Catching Apnea): 76.37%
+Specificity (Avoiding False Alarms): 56.74%
+
+Running full clinical rollout with Raw Initial Target = 1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 3854 | TN: 9157 | FP: 1561 | FN: 2696
+Sensitivity (Catching Apnea): 58.84%
+Specificity (Avoiding False Alarms): 85.44%
+
+Running full clinical rollout with Raw Initial Target = 0.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 3049 | TN: 10007 | FP: 711 | FN: 3501
+Sensitivity (Catching Apnea): 46.55%
+Specificity (Avoiding False Alarms): 93.37%
+
+Running full clinical rollout with Raw Initial Target = -1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 2693 | TN: 10148 | FP: 570 | FN: 3857
+Sensitivity (Catching Apnea): 41.11%
+Specificity (Avoiding False Alarms): 94.68%
+
+Running full clinical rollout with Raw Initial Target = -3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 2051 | TN: 10277 | FP: 441 | FN: 4499
+Sensitivity (Catching Apnea): 31.31%
+Specificity (Avoiding False Alarms): 95.89%
+[seed 42] fm_hybrid        AUC=0.7540
+
+########## SEED 0 ##########
+[seed 0] baseline         SKIP (cached AUC=0.7434)
+Calculating safe trajectory windows (preventing patient crossover)...
+Dataset ready: Built 15202 safe sliding windows.
+
+Running full clinical rollout with Raw Initial Target = 5000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 4966 | TN: 4707 | FP: 6011 | FN: 1584
+Sensitivity (Catching Apnea): 75.82%
+Specificity (Avoiding False Alarms): 43.92%
+
+Running full clinical rollout with Raw Initial Target = 3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 4871 | TN: 5437 | FP: 5281 | FN: 1679
+Sensitivity (Catching Apnea): 74.37%
+Specificity (Avoiding False Alarms): 50.73%
+
+Running full clinical rollout with Raw Initial Target = 1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 4039 | TN: 9011 | FP: 1707 | FN: 2511
+Sensitivity (Catching Apnea): 61.66%
+Specificity (Avoiding False Alarms): 84.07%
+
+Running full clinical rollout with Raw Initial Target = 0.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 3599 | TN: 9803 | FP: 915 | FN: 2951
+Sensitivity (Catching Apnea): 54.95%
+Specificity (Avoiding False Alarms): 91.46%
+
+Running full clinical rollout with Raw Initial Target = -1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 3280 | TN: 9979 | FP: 739 | FN: 3270
+Sensitivity (Catching Apnea): 50.08%
+Specificity (Avoiding False Alarms): 93.11%
+
+Running full clinical rollout with Raw Initial Target = -3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 2802 | TN: 10085 | FP: 633 | FN: 3748
+Sensitivity (Catching Apnea): 42.78%
+Specificity (Avoiding False Alarms): 94.09%
+[seed 0] fm_hybrid        AUC=0.7329
+
+########## SEED 1 ##########
+[seed 1] baseline         SKIP (cached AUC=0.7449)
+Calculating safe trajectory windows (preventing patient crossover)...
+Dataset ready: Built 15202 safe sliding windows.
+Resuming: 37 (seed,config) runs already complete; skipping those.
+
+########## SEED 42 ##########
+[seed 42] baseline         SKIP (cached AUC=0.7527)
+[seed 42] fm_hybrid        SKIP (cached AUC=0.7540)
+
+########## SEED 0 ##########
+[seed 0] baseline         SKIP (cached AUC=0.7434)
+[seed 0] fm_hybrid        SKIP (cached AUC=0.7329)
+
+########## SEED 1 ##########
+[seed 1] baseline         SKIP (cached AUC=0.7449)
+Calculating safe trajectory windows (preventing patient crossover)...
+Dataset ready: Built 15202 safe sliding windows.
+
+Running full clinical rollout with Raw Initial Target = 5000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 5329 | TN: 4101 | FP: 6617 | FN: 1221
+Sensitivity (Catching Apnea): 81.36%
+Specificity (Avoiding False Alarms): 38.26%
+
+Running full clinical rollout with Raw Initial Target = 3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 5458 | TN: 5394 | FP: 5324 | FN: 1092
+Sensitivity (Catching Apnea): 83.33%
+Specificity (Avoiding False Alarms): 50.33%
+
+Running full clinical rollout with Raw Initial Target = 1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 4197 | TN: 8562 | FP: 2156 | FN: 2353
+Sensitivity (Catching Apnea): 64.08%
+Specificity (Avoiding False Alarms): 79.88%
+
+Running full clinical rollout with Raw Initial Target = 0.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 3427 | TN: 9901 | FP: 817 | FN: 3123
+Sensitivity (Catching Apnea): 52.32%
+Specificity (Avoiding False Alarms): 92.38%
+
+Running full clinical rollout with Raw Initial Target = -1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 3087 | TN: 10094 | FP: 624 | FN: 3463
+Sensitivity (Catching Apnea): 47.13%
+Specificity (Avoiding False Alarms): 94.18%
+
+Running full clinical rollout with Raw Initial Target = -3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 2632 | TN: 10190 | FP: 528 | FN: 3918
+Sensitivity (Catching Apnea): 40.18%
+Specificity (Avoiding False Alarms): 95.07%
+[seed 1] fm_hybrid        AUC=0.7596
+
+########## SEED 2 ##########
+[seed 2] baseline         SKIP (cached AUC=0.7517)
+Calculating safe trajectory windows (preventing patient crossover)...
+Dataset ready: Built 15202 safe sliding windows.
+
+Running full clinical rollout with Raw Initial Target = 5000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 4701 | TN: 4707 | FP: 6011 | FN: 1849
+Sensitivity (Catching Apnea): 71.77%
+Specificity (Avoiding False Alarms): 43.92%
+
+Running full clinical rollout with Raw Initial Target = 3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 4691 | TN: 5462 | FP: 5256 | FN: 1859
+Sensitivity (Catching Apnea): 71.62%
+Specificity (Avoiding False Alarms): 50.96%
+
+Running full clinical rollout with Raw Initial Target = 1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 4161 | TN: 8963 | FP: 1755 | FN: 2389
+Sensitivity (Catching Apnea): 63.53%
+Specificity (Avoiding False Alarms): 83.63%
+
+Running full clinical rollout with Raw Initial Target = 0.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 3266 | TN: 9837 | FP: 881 | FN: 3284
+Sensitivity (Catching Apnea): 49.86%
+Specificity (Avoiding False Alarms): 91.78%
+
+Running full clinical rollout with Raw Initial Target = -1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 3008 | TN: 10119 | FP: 599 | FN: 3542
+Sensitivity (Catching Apnea): 45.92%
+Specificity (Avoiding False Alarms): 94.41%
+
+Running full clinical rollout with Raw Initial Target = -3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 2374 | TN: 10267 | FP: 451 | FN: 4176
+Sensitivity (Catching Apnea): 36.24%
+Specificity (Avoiding False Alarms): 95.79%
+[seed 2] fm_hybrid        AUC=0.7205
+
+########## SEED 3 ##########
+[seed 3] baseline         SKIP (cached AUC=0.7599)
+Calculating safe trajectory windows (preventing patient crossover)...
+Dataset ready: Built 15202 safe sliding windows.
+Resuming: 39 (seed,config) runs already complete; skipping those.
+
+########## SEED 42 ##########
+[seed 42] baseline         SKIP (cached AUC=0.7527)
+[seed 42] fm_hybrid        SKIP (cached AUC=0.7540)
+
+########## SEED 0 ##########
+[seed 0] baseline         SKIP (cached AUC=0.7434)
+[seed 0] fm_hybrid        SKIP (cached AUC=0.7329)
+
+########## SEED 1 ##########
+[seed 1] baseline         SKIP (cached AUC=0.7449)
+[seed 1] fm_hybrid        SKIP (cached AUC=0.7596)
+
+########## SEED 2 ##########
+[seed 2] baseline         SKIP (cached AUC=0.7517)
+[seed 2] fm_hybrid        SKIP (cached AUC=0.7205)
+
+########## SEED 3 ##########
+[seed 3] baseline         SKIP (cached AUC=0.7599)
+Calculating safe trajectory windows (preventing patient crossover)...
+Dataset ready: Built 15202 safe sliding windows.
+
+Running full clinical rollout with Raw Initial Target = 5000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 5168 | TN: 4407 | FP: 6311 | FN: 1382
+Sensitivity (Catching Apnea): 78.90%
+Specificity (Avoiding False Alarms): 41.12%
+
+Running full clinical rollout with Raw Initial Target = 3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 4648 | TN: 6004 | FP: 4714 | FN: 1902
+Sensitivity (Catching Apnea): 70.96%
+Specificity (Avoiding False Alarms): 56.02%
+
+Running full clinical rollout with Raw Initial Target = 1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 4135 | TN: 9331 | FP: 1387 | FN: 2415
+Sensitivity (Catching Apnea): 63.13%
+Specificity (Avoiding False Alarms): 87.06%
+
+Running full clinical rollout with Raw Initial Target = 0.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 3415 | TN: 9873 | FP: 845 | FN: 3135
+Sensitivity (Catching Apnea): 52.14%
+Specificity (Avoiding False Alarms): 92.12%
+
+Running full clinical rollout with Raw Initial Target = -1000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 3311 | TN: 10036 | FP: 682 | FN: 3239
+Sensitivity (Catching Apnea): 50.55%
+Specificity (Avoiding False Alarms): 93.64%
+
+Running full clinical rollout with Raw Initial Target = -3000.0...
+  ...processed 5000/17268 minutes
+  ...processed 10000/17268 minutes
+  ...processed 15000/17268 minutes
+Results -> TP: 2906 | TN: 10100 | FP: 618 | FN: 3644
+Sensitivity (Catching Apnea): 44.37%
+Specificity (Avoiding False Alarms): 94.23%
+[seed 3] fm_hybrid        AUC=0.7401
+
+===== MULTI-SEED SUMMARY (5 seeds requested) =====
+config              mean    std   paired delta vs baseline (effect of REMOVING it)
+baseline          0.7505 0.0059
+fm_hybrid         0.7414 0.0141   -0.0091 +/- 0.0160  (2/5 seeds: removing raised AUC)

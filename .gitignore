@@ -15,7 +15,13 @@ data/
 *.dat
 *.hea
 *.rar
+.claude
 
 # Scratchpad files
 temp.py
 test_data_prep.py
+SURA_ICU_VITALS_DT (1).pdf
+paper_drafting
+
+# Third-party ECGFounder weights (370 MB, over GitHub 100 MB limit)
+checkpoint/1_lead_ECGFounder.pth

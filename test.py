@@ -23,8 +23,10 @@ def run_rollout(model, dataset, initial_target_raw_rtg, rtg_scale, device, conte
     tp, fp, fn, tn = 0, 0, 0, 0
     
     print(f"\nRunning full clinical rollout with Raw Initial Target = {initial_target_raw_rtg}...")
-    
-    states_hist = torch.zeros((1, context_len, model.state_dim), device=device)
+
+    # state_shape is (D,) for handcrafted features or (n_chunks, fm_dim) for Tier-1 FM chunk states
+    state_shape = tuple(dataset.states.shape[1:])
+    states_hist = torch.zeros((1, context_len, *state_shape), device=device)
     actions_hist = torch.zeros((1, context_len), dtype=torch.long, device=device)
     rtgs_hist = torch.zeros((1, context_len, 1), device=device)
     timesteps_hist = torch.zeros((1, context_len), dtype=torch.long, device=device)
@@ -58,7 +60,7 @@ def run_rollout(model, dataset, initial_target_raw_rtg, rtg_scale, device, conte
                 
             if is_new_patient:
                 # Reset histories and reset the target score for the new patient
-                states_hist = torch.zeros((1, context_len, model.state_dim), device=device)
+                states_hist = torch.zeros((1, context_len, *state_shape), device=device)
                 actions_hist = torch.zeros((1, context_len), dtype=torch.long, device=device)
                 rtgs_hist = torch.zeros((1, context_len, 1), device=device)
                 timesteps_hist = torch.zeros((1, context_len), dtype=torch.long, device=device)
@@ -73,7 +75,7 @@ def run_rollout(model, dataset, initial_target_raw_rtg, rtg_scale, device, conte
             normalized_rtg = current_raw_rtg / rtg_scale
             normalized_rtg = max(-1.0, min(1.0, normalized_rtg)) # Clamp to prevent embedding blowouts
             
-            states_hist = torch.cat([states_hist[:, 1:, :], current_state.unsqueeze(0).unsqueeze(0)], dim=1)
+            states_hist = torch.cat([states_hist[:, 1:], current_state.unsqueeze(0).unsqueeze(0)], dim=1)
             rtgs_hist = torch.cat([rtgs_hist[:, 1:, :], torch.tensor([[[normalized_rtg]]], device=device)], dim=1)
             timesteps_hist = torch.cat([timesteps_hist[:, 1:], torch.tensor([[safe_t]], device=device)], dim=1)
             

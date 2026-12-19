@@ -1,0 +1,13 @@
+device: cuda
+
+=== causal window, 5 min ===
+    fold 1/5: 7 held-out recordings, AUC after 40 epochs 0.8900
+    fold 2/5: 7 held-out recordings, AUC after 40 epochs 0.9554
+    fold 3/5: 7 held-out recordings, AUC after 40 epochs 0.9596
+    fold 4/5: 7 held-out recordings, AUC after 40 epochs 0.8853
+    fold 5/5: 7 held-out recordings, AUC after 40 epochs 0.8854
+[causal 5 min] chosen epochs 34: cross-fitted AUC 0.9273 | at 0.5: acc 0.811 sens 0.564 spec 0.964
+
+selected: causal 5-min window, 34 epochs (cross-fitted AUC 0.9273)
+withheld set (CNN alone, threshold 0.5): AUC 0.9619 acc 0.892 sens 0.776 spec 0.963
+saved data/rr_cnn_logits.npz

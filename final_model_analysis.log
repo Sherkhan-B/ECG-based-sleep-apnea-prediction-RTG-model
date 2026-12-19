@@ -1,0 +1,14 @@
+device: cuda
+retrained no_random_aug (state_dim=44) in 6.1 min
+parameters: 857,602
+Calculating safe trajectory windows (preventing patient crossover)...
+Dataset ready: Built 15202 safe sliding windows.
+latency per minute-step [cuda]: 2.58 ms
+latency per minute-step [cpu]: 4.29 ms
+RTG  +5000: sens=0.8737 spec=0.3216 (42s)
+RTG  +3000: sens=0.8203 spec=0.4813 (41s)
+RTG  +1000: sens=0.6728 spec=0.8182 (42s)
+RTG     +0: sens=0.5485 spec=0.9340 (47s)
+RTG  -1000: sens=0.4898 spec=0.9426 (40s)
+RTG  -3000: sens=0.4008 spec=0.9481 (41s)
+wrote final_model_preds.csv + final_model_per_patient.csv

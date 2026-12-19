@@ -49,7 +49,7 @@ class DecisionTransformer(nn.Module):
         return self._causal_mask[:sz, :sz]
 
     def forward(self, states, actions, returns_to_go, timesteps):
-        batch_size, seq_len, _ = states.shape
+        batch_size, seq_len = states.shape[:2]   # 3-D (feature states) or 4-D (Tier-1 FM chunk states)
         device = states.device
 
         if timesteps.max().item() >= self.max_ep_len:

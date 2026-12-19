@@ -1,0 +1,13 @@
+device: cuda
+[causal 5 min] cached: chosen epochs 34, cross-fitted AUC 0.9273
+
+=== centered window, 5 min ===
+    fold 1/5: 7 held-out recordings, AUC after 40 epochs 0.8858
+    fold 2/5: 7 held-out recordings, AUC after 40 epochs 0.9404
+    fold 3/5: 7 held-out recordings, AUC after 40 epochs 0.9726
+    fold 4/5: 7 held-out recordings, AUC after 40 epochs 0.8931
+    fold 5/5: 7 held-out recordings, AUC after 40 epochs 0.8888
+[centered 5 min] chosen epochs 18: cross-fitted AUC 0.9285 | at 0.5: acc 0.828 sens 0.595 spec 0.972
+
+selected: causal 5-min window, 34 epochs (cross-fitted AUC 0.9273)
+--cv-only: data/rr_cnn_logits.npz and checkpoints left untouched
